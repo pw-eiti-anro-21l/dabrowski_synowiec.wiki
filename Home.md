@@ -1,0 +1,35 @@
+# Projekt 1:
+
+## Istotne pliki:
+
+***
+
+* setup.py - plik został edytowany zgodnie z zaleceniami tutorialu ROS2 Launch System. Pozwala on na wykrycie pliku launch. Dodano kod:    
+`import os`  
+`from glob import glob`  
+.  
+.  
+.  
+`setup(`  
+.  
+.  
+.  
+    `data_files=[`  
+.  
+.  
+.  
+        `(os.path.join('share', package_name), glob('launch/*.launch.py'))`  
+
+* p1l.launch.py - plik napisany od podstaw, uruchamia on node controller i trutlesim_node. Tutaj przekazywane są również parametry, użyte do sterowania żółwiem: "W, S, A, D"
+
+* controller.py - plik napisany od podstaw, jest to publisher, który przekazuje wiadomości node'owi /sim przez topic /turtle1/cdm_vel i dzięki temu umożliwia sterowanie żółwiem. Funkcje warte wspomnienia to:  
+`def custom_params(self):` - funkcja pobiera wartości parametrów i przypisuje je do zmiennych klasy.  
+`def callback(self):` - funkcja publikuje pożądaną wiadomość, w zależności od użytego klawisza.  
+## Uruchamianie:
+
+***
+Aby uruchomić projekt należy udać się do lokalizacji workspace root, source'ować workspace komendą `. install/setup.bash` i uruchomić plik launch komendą:  
+`ros2 launch p1 p1l.launch.py`
+  
+
+
