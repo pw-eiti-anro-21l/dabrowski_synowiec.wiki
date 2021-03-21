@@ -30,6 +30,9 @@
 ***
 Aby uruchomić projekt należy udać się do lokalizacji workspace root, source'ować workspace komendą `. install/setup.bash` i uruchomić plik launch komendą:  
 `ros2 launch p1 p1l.launch.py`
-  
+## Struktura
 
+***
 
+![](https://user-images.githubusercontent.com/80084106/111920450-54a52e80-8a8f-11eb-99d9-42e44955a42e.jpg)  
+Jak można zobaczyć na powyższym grafie, utworzony node /custom_controller publikuje wiadomość msg i poprzez topic /turtle1/cmd_vel wysyła ją do subskrybenta, czyli node'a /sim, który jest po prostu nodem turtlesim_node ze zmienioną nazwą. 
