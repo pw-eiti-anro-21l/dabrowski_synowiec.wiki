@@ -20,6 +20,8 @@
 .  
         `(os.path.join('share', package_name), glob('launch/*.launch.py'))`  
 
+oraz punkt wejścia 'controller = p1.controller:main'
+
 * p1l.launch.py - plik napisany od podstaw, uruchamia on node controller i trutlesim_node. Tutaj przekazywane są również parametry, użyte do sterowania żółwiem: "W, S, A, D"
 
 * controller.py - plik napisany od podstaw, jest to publisher, który przekazuje wiadomości node'owi /sim przez topic /turtle1/cdm_vel i dzięki temu umożliwia sterowanie żółwiem. Funkcje warte wspomnienia to:  
