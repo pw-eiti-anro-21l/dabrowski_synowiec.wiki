@@ -4,7 +4,7 @@
 
 ***
 
-* setup.py - plik został edytowany zgodnie z zaleceniami tutorialu ROS2 Launch System. Pozwala on na wykrycie pliku launch. Dodano kod:    
+* setup.py - plik został edytowany zgodnie z zaleceniami tutorialu ROS2 Launch System. Pozwala on na wykrycie pliku launch oraz ustawia punkt wejścia na funkcję main kontrolera. Dodano kod:    
 `import os`  
 `from glob import glob`  
 .  
