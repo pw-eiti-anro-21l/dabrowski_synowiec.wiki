@@ -3,6 +3,7 @@
 ## Istotne pliki:
 
 ***
+Stworzone i przedstawione niżej pliki znajdują się w katalogu p1
 
 * setup.py - plik został edytowany zgodnie z zaleceniami tutorialu ROS2 Launch System. Pozwala on na wykrycie pliku launch oraz ustawia punkt wejścia na funkcję main kontrolera. Dodano kod:    
 `import os`  
